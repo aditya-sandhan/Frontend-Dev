@@ -1,0 +1,20 @@
+.box1{
+    display: grid;
+    width: 250px;
+    height: 200px;
+    gap: 20px;
+    grid-template-columns: auto auto auto;
+    margin-bottom: 20px;
+    text-align: center;
+    
+
+}
+.box2{
+    display: grid;
+    width: 300px;
+    height: 200px;
+    gap: 20px;
+    grid-template-columns: auto auto auto;
+    text-align: center;
+    margin: 10px 20px;
+}

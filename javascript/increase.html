@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>increase the Number</h1>
+    <p id="display">0</p>
+    <button onclick="increase()">click to increase</button>
+    <script>
+        let num = 0;
+        function increase(){
+            num++;
+            document.getElementById("display").textContent = num;
+        }
+
+    </script>
+</body>
+</html>
+

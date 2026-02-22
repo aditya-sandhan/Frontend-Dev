@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>DIGITAL CLOCK</h1>
+    <P id="hi"></P> 
+    <script>
+        function clock(){
+            let now = new Date();
+
+            let h = now.getHours();
+            let m = now.getMinutes();
+            let s = now.getSeconds();
+
+            if(h<10)
+                h="0"+h;
+            
+            if(m<10)
+                m="0"+m;
+            
+            if(s<10)
+                s="0"+s;
+            document.getElementById("hi").textContent = h+":"+m+":"+s;
+        }
+            
+            
+            setInterval(clock,1000 );
+            clock();
+
+
+        
+            
+    </script>         
+    
+</body>
+</html>

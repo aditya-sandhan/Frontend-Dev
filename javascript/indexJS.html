@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+    
+        num a =<input type="text" id="text1">
+        <br><br>
+        num b =<input type="text" id="text2">
+        <br><br>
+        <button onclick="add()">+</button>
+        <button onclick="sub()">-</button>
+        <button onclick="multi()">*</button>
+        <button onclick="Div()">/</button>
+        <br><br>
+        result =<input type="text" id="result">
+        <script>
+            document.getElementById("text1").value
+            document.getElementById("text2").value
+            function add() {
+                let a = document.getElementById("text1").value
+                let b = document.getElementById("text2").value
+                let c = Number(a)+Number(b);
+                document.getElementById("result").value = c
+                
+            }
+            function sub() {
+                let a = document.getElementById("text1").value
+                let b = document.getElementById("text2").value
+                let c = Number(a)-Number(b);
+                document.getElementById("result").value = c
+                
+            }
+            function multi() {
+                let a = document.getElementById("text1").value
+                let b = document.getElementById("text2").value
+                let c = Number(a)*Number(b);
+                document.getElementById("result").value = c
+                
+            }
+            function Div() {
+                let a = document.getElementById("text1").value
+                let b = document.getElementById("text2").value
+                let c = Number(a)/Number(b);
+                document.getElementById("result").value = c
+                
+            } 
+
+
+         </script>
+        <!-- num a =<input type="text" id="text1">
+        <br><br>
+        num b =<input type="text" id="text2">
+        <br><br>
+        <button onclick="operation('+')">+</button>
+        <button onclick="operation('-')">-</button>
+        <button onclick="operation('*')">*</button>
+        <button onclick="operation('/')">/</button>
+        <br><br>
+        result =<input type="result" id="text3">
+        <script>
+            function operation(op) {
+                let a = Number(document.getElementById("text1").value);
+                let b = Number(document.getElementById("text2").value);
+                let result;
+            }
+
+           switch (op) {
+            case '+':
+                result=a+b;
+                break;
+            case '-':
+                result=a-b;
+                break;
+            case '*':
+                result=a*b;
+                break;
+            case '/':
+                result=a/b;
+                break;
+           }
+           document.getElementById("text3").value=result;
+        </script> -->
+
+</body>
+</html>
